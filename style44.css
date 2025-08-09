@@ -1,0 +1,93 @@
+ :root {
+      --bg: #0f1724;
+      --card: #0b1220;
+      --accent: #ff6b35;
+      --accent2: #ffd166;
+      --bead: #ff8a65;
+      --twine: #a64b2a;
+      --glass: rgba(255,255,255,0.06);
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; margin: 0; }
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background:
+        radial-gradient(1200px 600px at 10% 10%, rgba(255,180,120,0.04), transparent 10%),
+        radial-gradient(800px 400px at 90% 80%, rgba(120,200,255,0.03), transparent 10%),
+        var(--bg);
+      font-family: Inter, sans-serif;
+      color: #e6eef8;
+      padding: 28px;
+    }
+    .panel {
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), transparent);
+      padding: 28px;
+      border-radius: 18px;
+      box-shadow: 0 10px 30px rgba(2,6,23,0.6);
+      border: 1px solid rgba(255,255,255,0.03);
+    }
+    .controls {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 20px;
+      color: #fbfbff;
+    }
+    p.lead {
+      margin: 0 0 14px;
+      color: #c7d7ff;
+      font-size: 13px;
+    }
+    input[type="text"], textarea {
+      width: 100%;
+      padding: 12px 14px;
+      background: var(--glass);
+      border: 1px solid rgba(255,255,255,0.04);
+      color: inherit;
+      border-radius: 10px;
+      outline: none;
+      font-size: 14px;
+      resize: vertical;
+    }
+    label.hint {
+      font-size: 12px;
+      color: #9fb3ff;
+    }
+    .row {
+      display: flex;
+      gap: 10px;
+    }
+    .btn {
+      display: inline-flex;
+      gap: 10px;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 16px;
+      border-radius: 10px;
+      background: linear-gradient(90deg, var(--accent), #ff3d00);
+      border: none;
+      color: #08101a;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 8px 30px rgba(255,80,40,0.14);
+      transition: transform 160ms ease, box-shadow 160ms;
+    }
+    .btn.secondary {
+      background: linear-gradient(90deg, #2b3948, #1b2a38);
+      color: #dbe9ff;
+      font-weight: 600;
+      border: 1px solid rgba(255,255,255,0.03);
+    }
+    .btn:active {
+      transform: translateY(2px);
+    }
+    .meta {
+      margin-top: 14px;
+      font-size: 13px;
+      color: #98b3ff;
+    }

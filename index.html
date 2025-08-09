@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Happy Raksha Bandhan </title>
+  <link rel="stylesheet" href="style44.css">
+</head>
+<body>
+    <div class="panel controls">
+      <h1>Happy Raksha Bandhan 🎊</h1>
+      <p class="lead">Dear Brother, This Raksha Bandhan, I promise to protect you and be there always. </p>
+
+      <label class="hint">WhatsApp Number</label>
+      <input id="phone" type="text" placeholder="Enter WhatsApp Number" maxlength="15"/>
+
+      <label class="hint">Brother name</label>
+      <input id="sname" type="text" placeholder="Enter Brother Name" maxlength="26"/>
+
+      <label class="hint">Message (optional)</label>
+      <textarea id="message" placeholder="Write something sweet..." rows="4"></textarea>
+
+      <div class="row" style="margin-top:6px;">
+        <button class="btn" id="tieBtn">Tie Rakhi</button>
+        <button class="btn secondary" id="previewBtn">Preview on Screen</button>
+      </div>
+
+      <div class="meta">Tip: WhatsApp message will be sent automatically when you click "Tie Rakhi".</div>
+    </div>
+
+  <div id="modal" style="position:fixed; inset:0; display:none; align-items:center; justify-content:center; background:rgba(2,6,23,0.6); z-index:80;">
+    <div style="width:92%; max-width:520px; background:linear-gradient(180deg,#071122,#0d2333); padding:18px; border-radius:12px; border:1px solid rgba(255,255,255,0.03); text-align:center;">
+      <h2 id="modalTitle" style="margin:0 0 8px 0">Rakhi tied!</h2>
+      <p id="modalMsg" style="margin:0 0 14px 0; color:#cfe3ff"></p>
+      <button id="closeModal" class="btn">Close</button>
+    </div>
+  </div>
+  <script src="script44.js"></script>
+  </body>
+</html>
